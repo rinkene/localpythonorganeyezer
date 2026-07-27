@@ -1,0 +1,1 @@
+So basically there are two types, first one is the .py version, so you guys can see the whole code if you want, and maybe upgrade it for youself. Aswell, I added the .exe version, this is my first .exe version programm, so I hope it will work on other computers too. For .exe just open "dist" folder and open the only file there is. thank you
